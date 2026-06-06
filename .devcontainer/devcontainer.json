@@ -1,0 +1,15 @@
+{
+    "name": "Enterprise Bigdata Ingestion",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "data-engine",
+    "workspaceFolder": "/workspace",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "vscjava.vscode-java-pack"
+            ]
+        }
+    },
+    "remoteUser": "root"
+}

@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  data-engine:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    volumes:
+      - .:/workspace
+      - lakehouse_volume:/workspace/lakehouse
+    environment:
+      - ENVIRONMENT=DEVELOPMENT
+      - JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+    tty: true
+    stdin_open: true
+
+volumes:
+  lakehouse_volume:
